@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Margarita Guevara | Nosotras</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+
+    <!-- Load fonts style after rendering the layout styles -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+
+</head>
+
+<body>
+    <!-- Start Top Nav -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block" id="templatemo_nav_top">
+        <div class="container text-light">
+            <div class="w-100 d-flex justify-content-between">
+                <div>
+                    <i class="fa fa-envelope mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="mailto:hola@margaritaguevara.co">hola@margaritaguevara.co</a>
+                    <i class="fa fa-phone mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="tel:+573000000000">+57 300 000 0000</a>
+                </div>
+                <div>
+                    <a class="text-light" href="https://www.instagram.com/margaritaguevara.col" target="_blank" rel="sponsored"><i class="fab fa-instagram fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="https://wa.me/573000000000" target="_blank"><i class="fab fa-whatsapp fa-sm fa-fw me-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Close Top Nav -->
+
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <a class="navbar-brand align-self-center" href="index.html">
+                <img src="assets/img/logo.png" alt="Margarita Guevara" class="navbar-logo-img" style="height: 70px;">
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between" id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Nosotras</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar align-self-center d-flex">
+                    <div class="d-lg-none flex-sm-fill mt-3 mb-4 col-7 col-sm-auto pr-3">
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="inputMobileSearch" placeholder="Buscar...">
+                            <div class="input-group-text">
+                                <i class="fa fa-fw fa-search"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="nav-icon d-none d-lg-inline" href="#" data-bs-toggle="modal" data-bs-target="#templatemo_search">
+                        <i class="fa fa-fw fa-search text-dark mr-2"></i>
+                    </a>
+                    <a class="nav-icon position-relative text-decoration-none" href="#">
+                        <i class="fa fa-fw fa-cart-arrow-down text-dark mr-1"></i>
+                        <span class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark">7</span>
+                    </a>
+                    <a class="nav-icon position-relative text-decoration-none" href="#">
+                        <i class="fa fa-fw fa-user text-dark mr-3"></i>
+                        <span class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark">+99</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Close Header -->
+
+ <!-- Modal -->
+<div class="modal fade bg-white" id="templatemo_search" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="w-100 pt-1 mb-5 text-right">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form action="" method="get" class="modal-content modal-body border-0 p-0">
+            <div class="input-group mb-2">
+                <input type="text" class="form-control" id="inputModalSearch" name="q" placeholder="Buscar...">
+                <button type="submit" class="input-group-text bg-success text-light">
+                    <i class="fa fa-fw fa-search text-white"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<style>
+    .about-rotator {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 14px 30px rgba(0,0,0,.25);
+    }
+
+    .about-rotator img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transform: scale(1.05);
+        transition: opacity 1.2s ease, transform 6s ease;
+    }
+
+    .about-rotator img.active {
+        opacity: 1;
+        transform: scale(1);
+        z-index: 1;
+    }
+
+    .about-rotator-dots {
+        position: absolute;
+        bottom: 14px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 8px;
+        z-index: 2;
+    }
+
+    .about-rotator-dots span {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: rgba(255,255,255,.5);
+        transition: background .3s ease, transform .3s ease;
+    }
+
+    .about-rotator-dots span.active {
+        background: #fff;
+        transform: scale(1.3);
+    }
+</style>
+
+<section class="bg-success py-5">
+    <div class="container">
+        <div class="row align-items-center py-5 g-5">
+            <div class="col-md-7 text-white">
+                <p class="mb-2" style="letter-spacing:.5px; font-size:14px; opacity:.85;">HECHO A MANO EN VALLEDUPAR</p>
+                <h1>Nosotras</h1>
+                <p>
+                    Margarita Guevara nació en Valledupar de las manos de artesanas que creen en
+                    la moda hecha con calma y con cariño. Cada alpargata, cada Mafalda y cada
+                    body bordado que sale de nuestro taller lleva un pedacito de nuestra historia
+                    y del talento colombiano.
+                </p>
+                <p>
+                    Todo comenzó como un pequeño proyecto familiar: un telar, lona de algodón
+                    y muchas horas de trabajo dedicadas a perfeccionar cada puntada. Con el tiempo,
+                    ese sueño se convirtió en un taller donde varias manos artesanas tejen, cosen
+                    y bordan cada pieza una por una, sin prisa y sin perder la esencia de lo hecho
+                    a mano.
+                </p>
+                <p>
+                    Creemos en una moda consciente: materiales naturales, procesos tradicionales
+                    y un compromiso real con las manos que hacen posible cada colección. Por eso,
+                    detrás de cada par de alpargatas y cada Mafalda tejida, hay una historia de
+                    esfuerzo, identidad y amor por lo colombiano.
+                </p>
+                <a href="shop.html" class="btn btn-light btn-lg mt-2">Conoce nuestra colección</a>
+            </div>
+
+            <div class="col-md-5">
+                <div class="about-rotator" id="aboutRotator">
+                    <img src="assets/img/alpargata-lifestyle-2.jpg" class="active" alt="Alpargatas artesanales - proceso a mano">
+                    <img src="assets/img/mafalda-1.jpg" alt="Mafalda tejida a mano">
+                    <img src="assets/img/alpargata-negro.jpg" alt="Alpargata clásica hecha a mano">
+                    <img src="assets/img/mafalda-3.jpg" alt="Detalle tejido Mafalda artesanal">
+                    <div class="about-rotator-dots">
+                        <span class="active"></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Close Banner -->
+
+<script>
+    (function () {
+        const rotator = document.getElementById('aboutRotator');
+        const images = rotator.querySelectorAll('img');
+        const dots = rotator.querySelectorAll('.about-rotator-dots span');
+        let current = 0;
+
+        setInterval(function () {
+            images[current].classList.remove('active');
+            dots[current].classList.remove('active');
+
+            current = (current + 1) % images.length;
+
+            images[current].classList.add('active');
+            dots[current].classList.add('active');
+        }, 3500);
+    })();
+</script>
+
+<!-- ============================================= -->
+<!-- Start Comentarios de Clientes (Compacto) -->
+<!-- ============================================= -->
+<style>
+    .reviews-section {
+        background: #FBF6F1;
+        padding: 36px 0;
+        overflow: hidden;
+    }
+
+    .reviews-section h1 {
+        font-size: 26px;
+    }
+
+    .reviews-section p {
+        font-size: 14px;
+    }
+
+    .reviews-track-wrap {
+        overflow: hidden;
+        position: relative;
+        mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+
+    .reviews-track,
+    .reviews-track-reverse {
+        display: flex;
+        width: max-content;
+        margin-top: 14px;
+        will-change: transform;
+        backface-visibility: hidden;
+    }
+
+    /* Duración aumentada porque ahora hay más tarjetas por fila:
+       mantiene la misma velocidad de desplazamiento (px/seg) que antes. */
+    .reviews-track {
+        animation: reviewsScroll 48s linear infinite;
+    }
+
+    .reviews-track-reverse {
+        animation: reviewsScrollReverse 48s linear infinite;
+    }
+
+    .reviews-track-wrap:hover .reviews-track,
+    .reviews-track-wrap:hover .reviews-track-reverse {
+        animation-play-state: paused;
+    }
+
+    /* Clave del arreglo: el 50% ahora coincide EXACTO con el borde
+       entre el set original y el duplicado, porque el espaciado
+       ya no depende de "gap" (que reparte huecos de forma irregular)
+       sino de un margin fijo por tarjeta. Esto elimina el corte visible. */
+    @keyframes reviewsScroll {
+        0%   { transform: translate3d(0, 0, 0); }
+        100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @keyframes reviewsScrollReverse {
+        0%   { transform: translate3d(-50%, 0, 0); }
+        100% { transform: translate3d(0, 0, 0); }
+    }
+
+    .review-card {
+        flex: 0 0 220px;
+        margin-right: 16px;
+        background: #fff;
+        border: 1px solid #E8DDD1;
+        border-radius: 12px;
+        padding: 14px 16px;
+        box-shadow: 0 4px 10px rgba(150,113,79,.10);
+        transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .review-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 18px rgba(150,113,79,.2);
+    }
+
+    .review-stars i {
+        color: #B08968;
+        font-size: 11px;
+    }
+
+    .review-text {
+        font-family: 'Jost', sans-serif;
+        font-size: 12.5px;
+        color: #5C4A3A;
+        margin: 8px 0 12px;
+        line-height: 1.45;
+    }
+
+    .review-author {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .review-avatar {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: #C8A98E;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Playfair Display', serif;
+        font-weight: 600;
+        font-size: 13px;
+        flex-shrink: 0;
+    }
+
+    .review-author-name {
+        font-family: 'Playfair Display', serif;
+        font-weight: 600;
+        font-size: 12.5px;
+        color: #4A3A2C;
+        margin-bottom: 1px;
+    }
+
+    .review-author-role {
+        font-family: 'Jost', sans-serif;
+        font-size: 11px;
+        color: #B08968;
+    }
+</style>
+
+<section class="reviews-section">
+    <div class="container text-center pb-2">
+        <h1 style="color:#96714F;">Lo Que Dicen Nuestras Clientas</h1>
+        <p style="color:#7A6250;">
+            Historias reales de quienes ya visten Margarita Guevara.
+        </p>
+    </div>
+
+    <!-- Fila 1: hacia la izquierda -->
+    <div class="reviews-track-wrap">
+        <div class="reviews-track">
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Las alpargatas son comodísimas y se nota la calidad artesanal."</p>
+                <div class="review-author">
+                    <div class="review-avatar">L</div>
+                    <div>
+                        <div class="review-author-name">Laura M.</div>
+                        <div class="review-author-role">Valledupar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"La Mafalda que compré es hermosa, el tejido es finísimo."</p>
+                <div class="review-author">
+                    <div class="review-avatar">C</div>
+                    <div>
+                        <div class="review-author-name">Camila R.</div>
+                        <div class="review-author-role">Bogotá</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Le compré el body bordado a mi bebé y quedó fascinada."</p>
+                <div class="review-author">
+                    <div class="review-avatar">D</div>
+                    <div>
+                        <div class="review-author-name">Daniela P.</div>
+                        <div class="review-author-role">Santa Marta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Excelente atención y el empaque hermoso, con mucho cariño."</p>
+                <div class="review-author">
+                    <div class="review-avatar">J</div>
+                    <div>
+                        <div class="review-author-name">Juliana T.</div>
+                        <div class="review-author-role">Barranquilla</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Ya tengo tres pares de alpargatas, son mi calzado favorito."</p>
+                <div class="review-author">
+                    <div class="review-avatar">M</div>
+                    <div>
+                        <div class="review-author-name">María F.</div>
+                        <div class="review-author-role">Valledupar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"El diseño es único, nunca había visto algo así de bien hecho."</p>
+                <div class="review-author">
+                    <div class="review-avatar">I</div>
+                    <div>
+                        <div class="review-author-name">Isabella G.</div>
+                        <div class="review-author-role">Cúcuta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Volveré a comprar sin duda, la atención fue impecable."</p>
+                <div class="review-author">
+                    <div class="review-avatar">R</div>
+                    <div>
+                        <div class="review-author-name">Rosa A.</div>
+                        <div class="review-author-role">Montería</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Cada pieza se siente hecha con amor, se nota el detalle."</p>
+                <div class="review-author">
+                    <div class="review-avatar">G</div>
+                    <div>
+                        <div class="review-author-name">Gabriela N.</div>
+                        <div class="review-author-role">Riohacha</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Duplicado exacto para loop infinito (no borrar ni modificar el orden) -->
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Las alpargatas son comodísimas y se nota la calidad artesanal."</p>
+                <div class="review-author">
+                    <div class="review-avatar">L</div>
+                    <div>
+                        <div class="review-author-name">Laura M.</div>
+                        <div class="review-author-role">Valledupar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"La Mafalda que compré es hermosa, el tejido es finísimo."</p>
+                <div class="review-author">
+                    <div class="review-avatar">C</div>
+                    <div>
+                        <div class="review-author-name">Camila R.</div>
+                        <div class="review-author-role">Bogotá</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Le compré el body bordado a mi bebé y quedó fascinada."</p>
+                <div class="review-author">
+                    <div class="review-avatar">D</div>
+                    <div>
+                        <div class="review-author-name">Daniela P.</div>
+                        <div class="review-author-role">Santa Marta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Excelente atención y el empaque hermoso, con mucho cariño."</p>
+                <div class="review-author">
+                    <div class="review-avatar">J</div>
+                    <div>
+                        <div class="review-author-name">Juliana T.</div>
+                        <div class="review-author-role">Barranquilla</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Ya tengo tres pares de alpargatas, son mi calzado favorito."</p>
+                <div class="review-author">
+                    <div class="review-avatar">M</div>
+                    <div>
+                        <div class="review-author-name">María F.</div>
+                        <div class="review-author-role">Valledupar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"El diseño es único, nunca había visto algo así de bien hecho."</p>
+                <div class="review-author">
+                    <div class="review-avatar">I</div>
+                    <div>
+                        <div class="review-author-name">Isabella G.</div>
+                        <div class="review-author-role">Cúcuta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Volveré a comprar sin duda, la atención fue impecable."</p>
+                <div class="review-author">
+                    <div class="review-avatar">R</div>
+                    <div>
+                        <div class="review-author-name">Rosa A.</div>
+                        <div class="review-author-role">Montería</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Cada pieza se siente hecha con amor, se nota el detalle."</p>
+                <div class="review-author">
+                    <div class="review-avatar">G</div>
+                    <div>
+                        <div class="review-author-name">Gabriela N.</div>
+                        <div class="review-author-role">Riohacha</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fila 2: hacia la derecha -->
+    <div class="reviews-track-wrap">
+        <div class="reviews-track-reverse">
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"El envío fue rápido y las tallas quedaron perfectas."</p>
+                <div class="review-author">
+                    <div class="review-avatar">A</div>
+                    <div>
+                        <div class="review-author-name">Andrea S.</div>
+                        <div class="review-author-role">Cartagena</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Los colores son tal cual la foto, muy buena calidad."</p>
+                <div class="review-author">
+                    <div class="review-avatar">P</div>
+                    <div>
+                        <div class="review-author-name">Paula G.</div>
+                        <div class="review-author-role">Medellín</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Regalé una Mafalda y quedaron encantados. Recomendado."</p>
+                <div class="review-author">
+                    <div class="review-avatar">S</div>
+                    <div>
+                        <div class="review-author-name">Sofía V.</div>
+                        <div class="review-author-role">Valledupar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Compré para toda la familia, todo llegó impecable."</p>
+                <div class="review-author">
+                    <div class="review-avatar">N</div>
+                    <div>
+                        <div class="review-author-name">Natalia C.</div>
+                        <div class="review-author-role">Bucaramanga</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Apoyar marcas colombianas hechas a mano no decepciona."</p>
+                <div class="review-author">
+                    <div class="review-avatar">V</div>
+                    <div>
+                        <div class="review-author-name">Valentina O.</div>
+                        <div class="review-author-role">Santa Marta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Me encantó el detalle bordado a mano, se ve muy fino."</p>
+                <div class="review-author">
+                    <div class="review-avatar">F</div>
+                    <div>
+                        <div class="review-author-name">Fernanda L.</div>
+                        <div class="review-author-role">Pereira</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Superó mis expectativas, la calidad se siente en la tela."</p>
+                <div class="review-author">
+                    <div class="review-avatar">K</div>
+                    <div>
+                        <div class="review-author-name">Karen D.</div>
+                        <div class="review-author-role">Ibagué</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Un regalo perfecto, todos preguntaron dónde lo compré."</p>
+                <div class="review-author">
+                    <div class="review-avatar">E</div>
+                    <div>
+                        <div class="review-author-name">Elena B.</div>
+                        <div class="review-author-role">Sincelejo</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Duplicado exacto para loop infinito (no borrar ni modificar el orden) -->
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"El envío fue rápido y las tallas quedaron perfectas."</p>
+                <div class="review-author">
+                    <div class="review-avatar">A</div>
+                    <div>
+                        <div class="review-author-name">Andrea S.</div>
+                        <div class="review-author-role">Cartagena</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Los colores son tal cual la foto, muy buena calidad."</p>
+                <div class="review-author">
+                    <div class="review-avatar">P</div>
+                    <div>
+                        <div class="review-author-name">Paula G.</div>
+                        <div class="review-author-role">Medellín</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Regalé una Mafalda y quedaron encantados. Recomendado."</p>
+                <div class="review-author">
+                    <div class="review-avatar">S</div>
+                    <div>
+                        <div class="review-author-name">Sofía V.</div>
+                        <div class="review-author-role">Valledupar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Compré para toda la familia, todo llegó impecable."</p>
+                <div class="review-author">
+                    <div class="review-avatar">N</div>
+                    <div>
+                        <div class="review-author-name">Natalia C.</div>
+                        <div class="review-author-role">Bucaramanga</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Apoyar marcas colombianas hechas a mano no decepciona."</p>
+                <div class="review-author">
+                    <div class="review-avatar">V</div>
+                    <div>
+                        <div class="review-author-name">Valentina O.</div>
+                        <div class="review-author-role">Santa Marta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+                <p class="review-text">"Me encantó el detalle bordado a mano, se ve muy fino."</p>
+                <div class="review-author">
+                    <div class="review-avatar">F</div>
+                    <div>
+                        <div class="review-author-name">Fernanda L.</div>
+                        <div class="review-author-role">Pereira</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Superó mis expectativas, la calidad se siente en la tela."</p>
+                <div class="review-author">
+                    <div class="review-avatar">K</div>
+                    <div>
+                        <div class="review-author-name">Karen D.</div>
+                        <div class="review-author-role">Ibagué</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                <p class="review-text">"Un regalo perfecto, todos preguntaron dónde lo compré."</p>
+                <div class="review-author">
+                    <div class="review-avatar">E</div>
+                    <div>
+                        <div class="review-author-name">Elena B.</div>
+                        <div class="review-author-role">Sincelejo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ============================================= -->
+<!-- End Comentarios de Clientes (Compacto) -->
+<!-- ============================================= -->
+ <!-- ============================================= -->
+<!-- Start Nuestra Historia (Video) -->
+<!-- ============================================= -->
+<style>
+    .story-section {
+        background: #FBF6F1;
+        padding: 70px 0;
+    }
+
+    .story-eyebrow {
+        font-family: 'Jost', sans-serif;
+        font-weight: 500;
+        letter-spacing: 1px;
+        color: #B08968;
+        text-transform: uppercase;
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .story-section h1 {
+        font-family: 'Playfair Display', serif;
+        color: #6B4F3B;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .story-text p {
+        color: #6B5646;
+        font-family: 'Jost', sans-serif;
+        font-size: 15px;
+        line-height: 1.75;
+        margin-bottom: 18px;
+    }
+
+    .story-video-wrap {
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+        aspect-ratio: 4 / 5;
+        box-shadow: 0 16px 32px rgba(107,79,59,.22);
+    }
+
+    .story-video-wrap video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        background: #000;
+    }
+
+    .story-play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 2;
+        box-shadow: 0 6px 18px rgba(0,0,0,.25);
+        transition: transform .25s ease;
+    }
+
+    .story-play-btn:hover {
+        transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    .story-play-btn i {
+        color: #96714F;
+        font-size: 20px;
+        margin-left: 3px;
+    }
+
+    .story-badge {
+        position: absolute;
+        top: 18px;
+        left: 18px;
+        z-index: 2;
+        background: rgba(255,255,255,.92);
+        color: #96714F;
+        font-family: 'Jost', sans-serif;
+        font-weight: 600;
+        font-size: 12px;
+        letter-spacing: .5px;
+        text-transform: uppercase;
+        padding: 6px 14px;
+        border-radius: 50px;
+    }
+</style>
+
+<section class="story-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <!-- Texto -->
+            <div class="col-lg-6 story-text order-2 order-lg-1">
+                <p class="story-eyebrow">Nuestra historia</p>
+                <h1>Hecho con esfuerzo, desde cero</h1>
+                <p>
+                    Margarita Guevara nació de un sueño sencillo: crear moda hecha a mano con
+                    materiales nobles y mucho cariño. Todo comenzó en un pequeño rincón de
+                    Valledupar, con lona, hilo y una máquina de coser, mucho antes de tener
+                    un taller propio.
+                </p>
+                <p>
+                    Este video recoge esos primeros pasos: las primeras alpargatas cosidas a
+                    mano, los ensayos y errores, y la dedicación de quienes creyeron en este
+                    proyecto desde el día uno. Nada fue fácil, pero cada puntada nos acercó
+                    un poco más a lo que somos hoy.
+                </p>
+                <p>
+                    Ver de dónde venimos nos recuerda por qué seguimos haciendo las cosas con
+                    calma, con las manos, y con el mismo esfuerzo del primer día.
+                </p>
+                <a href="about.html" class="btn btn-promo btn-lg mt-2">Conoce más de nosotras</a>
+            </div>
+
+            <!-- Video -->
+            <div class="col-lg-6 order-1 order-lg-2">
+                <div class="story-video-wrap">
+                    <span class="story-badge">Desde el inicio</span>
+                    <video id="storyVideo" poster="./assets/video/nuestra-historia.mp4.mp4" controls>
+                        <source src="./assets/video/nuestra-historia.mp4.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+                    <div class="story-play-btn" id="storyPlayBtn">
+                        <i class="fa fa-play"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+    (function () {
+        const video = document.getElementById('storyVideo');
+        const playBtn = document.getElementById('storyPlayBtn');
+
+        playBtn.addEventListener('click', function () {
+            video.play();
+        });
+
+        video.addEventListener('play', function () {
+            playBtn.style.display = 'none';
+        });
+
+        video.addEventListener('pause', function () {
+            playBtn.style.display = 'flex';
+        });
+    })();
+</script>
+<!-- ============================================= -->
+<!-- End Nuestra Historia (Video) -->
+<!-- ============================================= -->  
+
+    <!-- Start Brands -->
+    <section class="bg-light py-5">
+        <div class="container my-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h1">Síguenos en Instagram</h1>
+                    <p>
+                        Nuevas piezas, detrás de cámaras de nuestro taller y clientas felices.
+                        Encuéntranos como <strong>@margaritaguevara.col</strong>
+                    </p>
+                </div>
+                <div class="col-lg-9 m-auto tempaltemo-carousel">
+                    <div class="row d-flex flex-row">
+                        <!--Controls-->
+                        <div class="col-1 align-self-center">
+                            <a class="h1" href="#templatemo-slide-brand" role="button" data-bs-slide="prev">
+                                <i class="text-light fas fa-chevron-left"></i>
+                            </a>
+                        </div>
+                        <!--End Controls-->
+
+                        <!--Carousel Wrapper-->
+                        <div class="col">
+                            <div class="carousel slide carousel-multi-item pt-2 pt-md-0" id="templatemo-slide-brand" data-bs-ride="carousel">
+                                <!--Slides-->
+                                <div class="carousel-inner product-links-wap" role="listbox">
+
+                                    <!--First slide-->
+                                    <div class="carousel-item active">
+                                        <div class="row">
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/alpargata-lifestyle-1.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/mafalda-4.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/tshirt-carlota-burdeos.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/alpargata-guayaba.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!--End First slide-->
+
+                                    <!--Second slide-->
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/alpargata-lila.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/mafalda-6.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/tshirt-ramon-marfil.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/alpargata-miel.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!--End Second slide-->
+
+                                    <!--Third slide-->
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/alpargata-lifestyle-4.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/mafalda-7.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/tshirt-caleb-chocolate.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                            <div class="col-3 p-md-2">
+                                                <a class="insta-tile" href="https://www.instagram.com/margaritaguevara.col" target="_blank"><img class="img-fluid brand-img insta-img" src="assets/img/alpargata-terracota.jpg" alt="Instagram Margarita Guevara"><i class="fab fa-instagram insta-icon"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!--End Third slide-->
+
+                                </div>
+                                <!--End Slides-->
+                            </div>
+                        </div>
+                        <!--End Carousel Wrapper-->
+
+                        <!--Controls-->
+                        <div class="col-1 align-self-center">
+                            <a class="h1" href="#templatemo-slide-brand" role="button" data-bs-slide="next">
+                                <i class="text-light fas fa-chevron-right"></i>
+                            </a>
+                        </div>
+                        <!--End Controls-->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Brands-->
+
+
+    <!-- Start Footer -->
+    <footer class="bg-dark" id="tempaltemo_footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 pt-5">
+                    <img src="assets/img/logo.png" alt="Margarita Guevara" class="footer-logo-img mb-3">
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt fa-fw"></i>
+                            Mz 3 Casa 2, Barrio Casimiro Maestre, Valledupar, Cesar
+                        </li>
+                        <li>
+                            <i class="fab fa-whatsapp fa-fw"></i>
+                            <a class="text-decoration-none" href="https://wa.me/573000000000" target="_blank">+57 300 000 0000</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope fa-fw"></i>
+                            <a class="text-decoration-none" href="mailto:hola@margaritaguevara.co">hola@margaritaguevara.co</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Productos</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="shop.html">Alpargatas</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Mafaldas</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Camisetas</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Novedades</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Edición limitada</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Más Información</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="index.html">Inicio</a></li>
+                        <li><a class="text-decoration-none" href="about.html">Nosotras</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Tienda</a></li>
+                        <li><a class="text-decoration-none" href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="row text-light mb-4">
+                <div class="col-12 mb-3">
+                    <div class="w-100 my-3 border-top border-light"></div>
+                </div>
+                <div class="col-auto me-auto">
+                    <ul class="list-inline text-left footer-icons">
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.instagram.com/margaritaguevara.col"><i class="fab fa-instagram fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://wa.me/573000000000"><i class="fab fa-whatsapp fa-lg fa-fw"></i></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-auto">
+                    <label class="sr-only" for="subscribeEmail">Correo electrónico</label>
+                    <div class="input-group mb-2">
+                        <input type="text" class="form-control bg-dark border-light" id="subscribeEmail" placeholder="Correo electrónico">
+                        <div class="input-group-text btn-success text-light">Suscribirme</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-100 bg-black py-3">
+            <div class="container">
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-light">
+                            Copyright &copy; 2026 Margarita Guevara. Todos los derechos reservados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Start Script -->
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <!-- End Script -->
+</body>
+
+</html>

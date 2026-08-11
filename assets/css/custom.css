@@ -1,0 +1,114 @@
+/*
+  Margarita Guevara — Custom Brand Styles
+  Base template: TemplateMo 559 Zay Shop (structure preserved)
+  ------------------------------------------------------------
+  Color tokens are sampled from the official brand palette.
+  All brand colors below are defined once as CSS variables and
+  reused across templatemo.css and this file to avoid duplication.
+*/
+
+:root {
+  /* Brand palette (from official color guide) */
+  --brand-cream: #f5f0ea;      /* page background */
+  --brand-ivory: #eee4da;      /* soft section background */
+  --brand-sand: #d9d0c8;       /* borders / dividers */
+  --brand-beige: #cdb59d;      /* light accents */
+  --brand-taupe: #a0938a;      /* muted text on light bg */
+  --brand-primary: #96775a;    /* main brand accent (buttons, links) */
+  --brand-primary-dark: #7c6249; /* hover state */
+  --brand-dark: #4a3d34;       /* header/footer dark brown */
+  --brand-darker: #2f261f;     /* deepest brown / bottom bar */
+  --brand-gold: #c3a04c;       /* logo gold, ratings, highlights */
+  --brand-gold-soft: #d9bd7b;
+  --brand-text: #3c332c;       /* body copy on light backgrounds */
+  --brand-text-light: #e9e0d6; /* body copy on dark backgrounds */
+}
+
+/* Typography pairing: Playfair Display for headings, Jost for body */
+body, ul, li, p, a, label, input, div, textarea, select, button {
+  font-family: 'Jost', sans-serif !important;
+}
+.h1, .h2, .h3, h1, h2, h3, .logo {
+  font-family: 'Playfair Display', serif !important;
+  letter-spacing: .3px;
+}
+.logo { letter-spacing: 1px; }
+
+body { background-color: var(--brand-cream); color: var(--brand-text); }
+
+/* Logo lockup in navbar / footer */
+.navbar-logo-img { height: 42px; width: auto; }
+#tempaltemo_footer .footer-logo-img { height: 46px; width: auto; filter: brightness(0) invert(1); opacity: .92; }
+
+/* Buttons: soften the template's sharp corners just slightly, brand shadow */
+.btn-success, .btn-outline-success { border-radius: 2px; }
+.btn-success:hover { background-color: var(--brand-primary-dark) !important; border-color: var(--brand-primary-dark) !important; }
+
+/* Hero */
+#template-mo-zay-hero-carousel .carousel-item img.hero-img {
+  border-radius: 4px;
+}
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px !important;
+  color: var(--brand-primary);
+  font-weight: 500 !important;
+}
+
+/* Category circle images */
+.category-img-wrap img { object-fit: cover; height: 260px; width: 260px; }
+
+/* Product cards */
+.card.product-wap .card-img, .card.product-wap img.card-img-top { object-fit: cover; height: 280px; }
+.card.product-wap .card-body a.h3 { font-size: 20px !important; }
+
+/* Fix: featured-product cards on the homepage use plain .card (no .product-wap),
+   so without this rule their images kept their native aspect ratio and ended up
+   very different heights (square alpargata vs. tall mafalda vs. tshirt). This
+   makes every product image on the site the same size regardless of source photo. */
+img.card-img-top {
+  object-fit: cover;
+  width: 100%;
+  height: 280px;
+}
+
+/* Fix: main product photo on shop-single.html (#product-detail) had no size
+   rule at all, so it rendered at native size — huge for some products, small
+   for others. Give it one consistent box across every product page. */
+#product-detail {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Fix: the small color/variant swatch thumbnails under the main product photo
+   were also unconstrained, so they didn't line up with each other. */
+.product-links-wap .card-img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Instagram / lookbook strip (repurposed brand carousel) */
+.insta-img { object-fit: cover; height: 220px; width: 100%; border-radius: 2px; }
+.brand-img { opacity: .88; filter: none; transition: .4s; }
+.brand-img:hover { opacity: 1; filter: none; transform: scale(1.02); transition: .4s; }
+.insta-tile { position: relative; display: block; overflow: hidden; }
+.insta-tile .insta-icon {
+  position: absolute; top: 10px; right: 10px; color: #fff;
+  font-size: 16px; text-shadow: 0 1px 4px rgba(0,0,0,.5);
+}
+
+/* Footer subscribe button */
+#tempaltemo_footer .input-group-text.btn-success { border-radius: 0; }
+
+/* Contact map tint to match brand (subtle) */
+#mapid { filter: sepia(12%) saturate(85%); }
+
+/* Small helper */
+.text-brand-gold { color: var(--brand-gold) !important; }
+.bg-ivory { background-color: var(--brand-ivory) !important; }
